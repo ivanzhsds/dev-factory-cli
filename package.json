@@ -1,0 +1,20 @@
+{
+  "name": "dev-factory-cli",
+  "version": "0.1.0",
+  "description": "Scaffold React, Vite, and Supabase web projects safely.",
+  "type": "module",
+  "bin": {
+    "devfactory": "./bin/devfactory.js"
+  },
+  "scripts": {
+    "start": "node ./bin/devfactory.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@microsoft/copilot-sdk": "^2.0.16"
+  }
+}
